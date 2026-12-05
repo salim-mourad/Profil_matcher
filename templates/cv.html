@@ -20,6 +20,7 @@ ul { list-style: none; margin: 1pt 0 2pt; }
 li { position: relative; padding-left: 22pt; text-align: justify; margin-bottom: 1pt; }
 li::before { content: "—"; position: absolute; left: 7pt; }
 .entry { margin-bottom: 2pt; }
+.cles { margin-top: 3pt; text-align: left; }
 </style>
 </head>
 <body>
@@ -34,6 +35,7 @@ li::before { content: "—"; position: absolute; left: 7pt; }
 
 <h2>Profil</h2>
 <p>{{ accroche }}</p>
+{% if cles %}<p class="cles"><b>Compétences clés :</b> {{ cles | join(" · ") }}</p>{% endif %}
 
 <h2>Formation</h2>
 {% for f in formation %}
